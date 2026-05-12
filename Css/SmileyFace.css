@@ -1,0 +1,30 @@
+#face{
+    height:400px;
+    width:400px;
+    background-color: rgb(251, 232, 21);
+    border-radius: 50%;
+}
+
+#smile{
+    height:75px;
+    width:200px;
+    background-color: brown;
+    border-radius: 0 0 50px 50px;
+    position: absolute;
+    top:250px;
+    left:110px;
+}
+
+#lefteye, #righteye{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top:100px;
+    left:100px;
+    display: inline-block;
+}
+#righteye{
+    left:250px;
+}

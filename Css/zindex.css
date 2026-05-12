@@ -1,0 +1,18 @@
+.box{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(45, 160, 51);
+    border: 2px solid black;
+
+}
+.one{
+    background-color: brown;
+    position: relative;
+    z-index: -1;
+}   
+.two{
+    background-color: blueviolet;
+    position: relative;
+    bottom:50px;
+    z-index: -2;
+}

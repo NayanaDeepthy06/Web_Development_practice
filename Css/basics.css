@@ -1,0 +1,17 @@
+<!--inline styling <h1 style ="color : yellow">NayanaDeepthy</h1> -->
+h1{
+        text-align: center;}
+
+p{ 
+    color:chocolate;
+    background-color: cornsilk;
+}
+button{
+    color:gold;
+    background: rgb(174, 20, 122);
+}
+h2{
+    color: #ffff00;
+    background-color: #84aed1;
+    text-align: start;
+}

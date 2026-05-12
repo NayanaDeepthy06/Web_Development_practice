@@ -1,0 +1,46 @@
+.box{
+    height: 100px;
+    width:300px;
+    background-color: chocolate;
+    /* animation-name: widthanime;
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-delay: 0s;
+    animation-iteration-count: 5;
+    animation-direction: altenate; */
+    animation: coloranime 3s ease 0s 5 normal;
+
+}
+
+@keyframes widthanime{
+    from{
+        width:50px;
+        background-color: red;
+    }
+    to{
+        width:300px;
+        background-color: indigo;
+        border-radius: 15px;
+    }
+}
+
+@keyframes fontanime{
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 40px;
+    }
+}
+/* %animation */
+@keyframes coloranime{
+    0%{
+        background-color:yellow;
+    }
+    50%{
+        background-color: violet;
+    }
+    100%{
+        background-color: red;
+    }
+}

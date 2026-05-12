@@ -1,0 +1,32 @@
+h1 {
+ text-align : center;
+ text-decoration:  wavy blue underline;
+ letter-spacing: 10px;
+ font-family:avantgarde,didot,sans-serif;
+}
+
+p {
+    font-weight :300;
+    line-height:2.5;
+    font-size: 20px;
+    font-family:Serif;
+    
+    
+    
+}
+
+h2{
+    text-align :end;
+    text-decoration: overline;
+    text-decoration-color:  red;
+    font-family:Impact;
+}
+h3{
+    text-align :start;   
+    text-decoration: line-through;
+    font-family:Impact;
+
+}
+a{
+    text-decoration: none;
+}

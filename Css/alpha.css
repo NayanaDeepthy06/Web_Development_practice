@@ -1,0 +1,11 @@
+div{
+    height:500px;
+    width:500px;
+    background-color: rgba(106, 231, 22, 1);
+    
+}
+
+#opacity{
+    background-color: blue;
+    opacity:1;
+}

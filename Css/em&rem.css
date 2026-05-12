@@ -1,0 +1,30 @@
+/* #outer{
+    height:500px;
+    width:500px;
+    background-color: olive;
+    border:2px solid black;
+    font-size: 20px;
+
+}
+
+#inner{
+    height:200px;
+    width:200px;
+    background-color: rgb(45, 45, 40);
+
+}
+
+button{
+    font-size:50px;
+    border-radius:15px;
+    border: 5px solid green;
+    padding-left:1em;
+    padding-right: 1em;
+} */
+ section{
+    font-size: 15px;
+ }
+
+div{
+    font-size: 2rem; 
+ }

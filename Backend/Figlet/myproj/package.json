@@ -1,0 +1,14 @@
+{
+  "name": "myproj",
+  "version": "1.0.0",
+  "description": "this is my first project abt how to create ur own package.jsom",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "R.NAYANA DEEPTHY",
+  "license": "ISC",
+  "dependencies": {
+    "give-me-a-joke": "^0.5.1"
+  }
+}

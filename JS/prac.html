@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form Validation</title>
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+<form onsubmit="return validateForm()">
+    Name: <br>
+    <input type="text" id="name"><br><br>
+
+    Password: <br>
+    <input type="password" id="password"><br><br>
+
+    <input type="submit" value="Submit">
+</form>
+
+<p id="result"></p>
+
+<script>
+function validateForm() {
+    var name = document.getElementById("name").value;
+    var password = document.getElementById("password").value;
+
+    if (name == "") {
+        document.getElementById("result").innerHTML = "❌ Name cannot be empty";
+        return false;
+    }
+
+    if (password.length < 6) {
+        document.getElementById("result").innerHTML = "❌ Password must be at least 6 characters";
+        return false;
+    }
+
+    document.getElementById("result").innerHTML = "✅ Form submitted successfully!";
+    return false; // prevents page reload (for demo)
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+h1{
+    border:2px solid purple;
+    width:33.3%;
+}
+
+#outer{
+    height:100px;
+    width:100px;
+    background-color: forestgreen;
+    margin:50px;
+    margin: 50px;
+}
+
+#inner {
+    height:40px;
+    width:40px;
+    background-color: rgb(215, 141, 225);
+    margin-left: 10%;
+}

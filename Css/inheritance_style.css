@@ -1,0 +1,7 @@
+div{
+    background-color: yellow;
+}
+
+button:hover{
+    background-color: red;
+}

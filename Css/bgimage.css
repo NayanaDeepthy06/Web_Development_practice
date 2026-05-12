@@ -1,0 +1,9 @@
+div{
+    height: 800px;
+    width:500px;
+    background-color: mediumslateblue;
+    margin: 10px auto;
+    background-image: url("plant.jpg");
+    background-size: cover;
+    color: white;
+}

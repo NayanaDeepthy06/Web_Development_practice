@@ -1,0 +1,25 @@
+.card{
+    width:200px;
+    height: 300px;
+    border:2px solid black;
+    display: inline-block;
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px black;
+    transition: 2s;      
+}
+
+.desc{
+    padding:0px 2px 0px 2px; 
+ }
+
+img{
+    width: 100px;
+    border-radius: 5px 5px 0 0;
+}
+
+
+
+.card:hover{
+    box-shadow: 0px 8px 16px goldenrod;
+}
